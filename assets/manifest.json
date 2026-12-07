@@ -1,0 +1,332 @@
+{
+  "bg_city": {
+    "file": "assets/backgrounds/bg_city.jpg",
+    "w": 1920,
+    "h": 1080
+  },
+  "bg_house": {
+    "file": "assets/backgrounds/bg_house.jpg",
+    "w": 1920,
+    "h": 1080
+  },
+  "bg_room": {
+    "file": "assets/backgrounds/bg_room.jpg",
+    "w": 1920,
+    "h": 1080
+  },
+  "bg_space": {
+    "file": "assets/backgrounds/bg_space.jpg",
+    "w": 1920,
+    "h": 1080
+  },
+  "bg_street": {
+    "file": "assets/backgrounds/bg_street.jpg",
+    "w": 1920,
+    "h": 1080
+  },
+  "breed_abyssinian": {
+    "file": "assets/breeds/breed_abyssinian.png",
+    "w": 187,
+    "h": 256
+  },
+  "breed_bengal": {
+    "file": "assets/breeds/breed_bengal.png",
+    "w": 220,
+    "h": 256
+  },
+  "breed_bread": {
+    "file": "assets/breeds/breed_bread.png",
+    "w": 227,
+    "h": 256
+  },
+  "breed_british": {
+    "file": "assets/breeds/breed_british.png",
+    "w": 230,
+    "h": 256
+  },
+  "breed_cornish_rex": {
+    "file": "assets/breeds/breed_cornish_rex.png",
+    "w": 182,
+    "h": 256
+  },
+  "breed_cosmic": {
+    "file": "assets/breeds/breed_cosmic.png",
+    "w": 227,
+    "h": 256
+  },
+  "breed_crystal": {
+    "file": "assets/breeds/breed_crystal.png",
+    "w": 225,
+    "h": 256
+  },
+  "breed_flame": {
+    "file": "assets/breeds/breed_flame.png",
+    "w": 225,
+    "h": 256
+  },
+  "breed_flower": {
+    "file": "assets/breeds/breed_flower.png",
+    "w": 221,
+    "h": 256
+  },
+  "breed_ghost": {
+    "file": "assets/breeds/breed_ghost.png",
+    "w": 217,
+    "h": 256
+  },
+  "breed_maine_coon": {
+    "file": "assets/breeds/breed_maine_coon.png",
+    "w": 230,
+    "h": 256
+  },
+  "breed_munchkin": {
+    "file": "assets/breeds/breed_munchkin.png",
+    "w": 256,
+    "h": 200
+  },
+  "breed_norwegian": {
+    "file": "assets/breeds/breed_norwegian.png",
+    "w": 237,
+    "h": 256
+  },
+  "breed_persian": {
+    "file": "assets/breeds/breed_persian.png",
+    "w": 256,
+    "h": 209
+  },
+  "breed_ragdoll": {
+    "file": "assets/breeds/breed_ragdoll.png",
+    "w": 229,
+    "h": 256
+  },
+  "breed_russian_blue": {
+    "file": "assets/breeds/breed_russian_blue.png",
+    "w": 183,
+    "h": 256
+  },
+  "breed_savannah": {
+    "file": "assets/breeds/breed_savannah.png",
+    "w": 165,
+    "h": 256
+  },
+  "breed_scottish_fold": {
+    "file": "assets/breeds/breed_scottish_fold.png",
+    "w": 241,
+    "h": 256
+  },
+  "breed_sea": {
+    "file": "assets/breeds/breed_sea.png",
+    "w": 229,
+    "h": 256
+  },
+  "breed_siamese": {
+    "file": "assets/breeds/breed_siamese.png",
+    "w": 218,
+    "h": 256
+  },
+  "breed_snow": {
+    "file": "assets/breeds/breed_snow.png",
+    "w": 226,
+    "h": 256
+  },
+  "breed_sphynx": {
+    "file": "assets/breeds/breed_sphynx.png",
+    "w": 195,
+    "h": 256
+  },
+  "breed_two_tails": {
+    "file": "assets/breeds/breed_two_tails.png",
+    "w": 242,
+    "h": 256
+  },
+  "breed_winged": {
+    "file": "assets/breeds/breed_winged.png",
+    "w": 228,
+    "h": 256
+  },
+  "cat_t2": {
+    "file": "assets/cats/cat_t2.png",
+    "w": 429,
+    "h": 512
+  },
+  "cat_t3": {
+    "file": "assets/cats/cat_t3.png",
+    "w": 512,
+    "h": 370
+  },
+  "cat_t4": {
+    "file": "assets/cats/cat_t4.png",
+    "w": 512,
+    "h": 387
+  },
+  "cat_t5": {
+    "file": "assets/cats/cat_t5.png",
+    "w": 512,
+    "h": 451
+  },
+  "cat_t6": {
+    "file": "assets/cats/cat_t6.png",
+    "w": 512,
+    "h": 303
+  },
+  "cat_t7": {
+    "file": "assets/cats/cat_t7.png",
+    "w": 512,
+    "h": 348
+  },
+  "cat_t8": {
+    "file": "assets/cats/cat_t8.png",
+    "w": 512,
+    "h": 337
+  },
+  "cat_t9": {
+    "file": "assets/cats/cat_t9.png",
+    "w": 512,
+    "h": 512
+  },
+  "cat_t10": {
+    "file": "assets/cats/cat_t10.png",
+    "w": 452,
+    "h": 512
+  },
+  "golden_kitten": {
+    "file": "assets/kittens/golden_kitten.png",
+    "w": 256,
+    "h": 131
+  },
+  "icon_bell": {
+    "file": "assets/icons/icon_bell.png",
+    "w": 109,
+    "h": 128
+  },
+  "icon_book": {
+    "file": "assets/icons/icon_book.png",
+    "w": 128,
+    "h": 82
+  },
+  "icon_bowl": {
+    "file": "assets/icons/icon_bowl.png",
+    "w": 128,
+    "h": 96
+  },
+  "icon_box": {
+    "file": "assets/icons/icon_box.png",
+    "w": 128,
+    "h": 96
+  },
+  "icon_catnip": {
+    "file": "assets/icons/icon_catnip.png",
+    "w": 128,
+    "h": 101
+  },
+  "icon_fish": {
+    "file": "assets/icons/icon_fish.png",
+    "w": 128,
+    "h": 84
+  },
+  "icon_gem": {
+    "file": "assets/icons/icon_gem.png",
+    "w": 128,
+    "h": 125
+  },
+  "icon_globe": {
+    "file": "assets/icons/icon_globe.png",
+    "w": 126,
+    "h": 128
+  },
+  "icon_laser": {
+    "file": "assets/icons/icon_laser.png",
+    "w": 128,
+    "h": 111
+  },
+  "icon_paw": {
+    "file": "assets/icons/icon_paw.png",
+    "w": 128,
+    "h": 116
+  },
+  "icon_purr": {
+    "file": "assets/icons/icon_purr.png",
+    "w": 128,
+    "h": 110
+  },
+  "icon_soul": {
+    "file": "assets/icons/icon_soul.png",
+    "w": 102,
+    "h": 128
+  },
+  "icon_timer": {
+    "file": "assets/icons/icon_timer.png",
+    "w": 92,
+    "h": 128
+  },
+  "icon_trophy": {
+    "file": "assets/icons/icon_trophy.png",
+    "w": 128,
+    "h": 121
+  },
+  "icon_yarn": {
+    "file": "assets/icons/icon_yarn.png",
+    "w": 128,
+    "h": 103
+  },
+  "kitten_black_loaf": {
+    "file": "assets/kittens/kitten_black_loaf.png",
+    "w": 256,
+    "h": 224
+  },
+  "kitten_black_sit": {
+    "file": "assets/kittens/kitten_black_sit.png",
+    "w": 225,
+    "h": 256
+  },
+  "kitten_calico_loaf": {
+    "file": "assets/kittens/kitten_calico_loaf.png",
+    "w": 256,
+    "h": 227
+  },
+  "kitten_calico_sit": {
+    "file": "assets/kittens/kitten_calico_sit.png",
+    "w": 224,
+    "h": 256
+  },
+  "kitten_ginger_loaf": {
+    "file": "assets/kittens/kitten_ginger_loaf.png",
+    "w": 256,
+    "h": 209
+  },
+  "kitten_ginger_sit": {
+    "file": "assets/kittens/kitten_ginger_sit.png",
+    "w": 226,
+    "h": 256
+  },
+  "kitten_tabby_loaf": {
+    "file": "assets/kittens/kitten_tabby_loaf.png",
+    "w": 256,
+    "h": 215
+  },
+  "kitten_tabby_sit": {
+    "file": "assets/kittens/kitten_tabby_sit.png",
+    "w": 227,
+    "h": 256
+  },
+  "kitten_tuxedo_loaf": {
+    "file": "assets/kittens/kitten_tuxedo_loaf.png",
+    "w": 256,
+    "h": 218
+  },
+  "kitten_tuxedo_sit": {
+    "file": "assets/kittens/kitten_tuxedo_sit.png",
+    "w": 220,
+    "h": 256
+  },
+  "kitten_white_loaf": {
+    "file": "assets/kittens/kitten_white_loaf.png",
+    "w": 256,
+    "h": 208
+  },
+  "kitten_white_sit": {
+    "file": "assets/kittens/kitten_white_sit.png",
+    "w": 222,
+    "h": 256
+  }
+}
