@@ -10,13 +10,15 @@ addEventListener('resize', resize); resize();
 
 const load = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
 const cats = [];
-for (const b of BREEDS) {
+let loading = true;
+// грузим все породы параллельно, рисовать начинаем сразу (пока — надпись «Загружаю»)
+Promise.all(BREEDS.map(async b => {
   try {
     const rig = await (await fetch(`./out/${b}/rig.json?${Date.now()}`)).json();
-    for (const [k, p] of Object.entries(rig.parts)) p.img = await load(`./out/${b}/${p.file}`);
-    cats.push({ id: b, rig, x: 0, dir: 1 });
-  } catch { /* порода ещё не нарезана */ }
-}
+    await Promise.all(Object.values(rig.parts).map(async p => { p.img = await load(`./out/${b}/${p.file}`); }));
+    return { id: b, rig, x: 0, dir: 1 };
+  } catch { return null; } // порода ещё не нарезана
+})).then(list => { cats.push(...list.filter(Boolean)); loading = false; });
 
 let anim = 'sit', speed = 1, showBones = false, T = 0;
 document.querySelectorAll('[data-a]').forEach(btn => btn.onclick = () => {
@@ -127,7 +129,7 @@ function frame(now) {
     ctx.fillStyle = '#5b3a29'; ctx.font = '600 18px system-ui'; ctx.textAlign = 'center';
     ctx.fillText(NAMES[c.id] ?? c.id, slot * (i + 0.5), gy + 60);
   });
-  if (!cats.length) { ctx.fillStyle = '#5b3a29'; ctx.font = '20px system-ui'; ctx.textAlign = 'center'; ctx.fillText('Части ещё не нарезаны', W / 2, H / 2); }
+  if (!cats.length) { ctx.fillStyle = '#5b3a29'; ctx.font = '600 22px system-ui'; ctx.textAlign = 'center'; ctx.fillText(loading ? 'Загружаю котиков…' : 'Части ещё не нарезаны', W / 2, H * 0.45); }
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
