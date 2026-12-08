@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Котики — тест скелетной анимации</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #f3e3c8; font-family: system-ui, sans-serif; color: #5b3a29; overflow: hidden; }
+  canvas { display: block; }
+  #ui { position: fixed; left: 50%; top: 14px; transform: translateX(-50%); display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+  button { font: 600 16px system-ui; padding: 8px 16px; border-radius: 12px; border: 3px solid #5b3a29; background: #fff6e6; color: #5b3a29; cursor: pointer; box-shadow: 0 3px 0 #5b3a29; }
+  button.on { background: #ffd970; }
+  #hint { position: fixed; left: 12px; bottom: 10px; font-size: 13px; opacity: .7; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="ui">
+  <button data-a="sit" class="on">Сидит</button>
+  <button data-a="run">Бежит</button>
+  <button data-a="jump">Прыгает</button>
+  <button id="slow">Замедлить</button>
+  <button id="bones">Кости</button>
+</div>
+<div id="hint">Один скелет и одни анимации на всех; породы — только картинки частей.</div>
+<script type="module" src="./rig.js"></script>
+</body>
+</html>
