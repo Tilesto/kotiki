@@ -11,6 +11,7 @@ figure{margin:0;background:#fff8e8;border:2px solid #4a2a1c22;border-radius:14px
 video{width:100%;border-radius:10px;display:block}
 figcaption{font-size:14px;padding:6px 4px 0;opacity:.8}
 a{color:#a0522d}
+.scroll{overflow-x:auto}table{border-collapse:separate;border-spacing:8px}th{font-size:15px;text-align:left;white-space:nowrap}td{background:#fff8e8;border-radius:12px;padding:4px}td video{width:260px}
 </style></head><body><main>
 <h1>Мейн-кун: три способа оживить одну картинку</h1>
 <p>Части мейн-куна одни и те же (нарисованы ChatGPT). Ниже — три способа заставить их двигаться.</p>
@@ -18,13 +19,16 @@ a{color:#a0522d}
 <h2>1. Наш скелет на Canvas (живой, в браузере)</h2>
 <p>Код на JS: моргание, гибкий хвост, плавный переход между анимациями. Открыть: <a href="./">art-test/</a>.</p>
 
-<h2>2. Rev2D — та же нарезка, «настоящий» риг</h2>
-<p>Модель — один JSON, его генерирует <code>rev2d/build.py</code>. Хвост — сетка на цепочке из 5 костей, у век свои параметры, хвост раскачивает физика-маятник. Анимации — параметры с плавными кривыми, моргание лежит отдельным слоем. Модель экспортируется в Spine и Live2D.</p>
-<div class="row">
-<figure><video src="rev2d/out/sit.mp4" autoplay loop muted playsinline></video><figcaption>сидит + моргает</figcaption></figure>
-<figure><video src="rev2d/out/run.mp4" autoplay loop muted playsinline></video><figcaption>бежит</figcaption></figure>
-<figure><video src="rev2d/out/jump.mp4" autoplay loop muted playsinline></video><figcaption>прыгает</figcaption></figure>
-</div>
+<h2>2. Rev2D — та же нарезка, «настоящий» риг (v2)</h2>
+<p>Модели генерирует скрипт <code>rev2d/build.py</code>, одинаково для всех пород. Что есть:</p>
+<ul>
+<li>у каждой лапы две кости, колени и стопы сгибаются, лапы в шаге и беге стоят на полу;</li>
+<li>хвост на 6 костях, по нему идут две волны (медленная и быстрая у кончика), в прыжке его раскачивает физика;</li>
+<li>уши подёргиваются (голова лежит в сетке-деформере);</li>
+<li>моргание, уши и дыхание — общий слой поверх любой позы.</li>
+</ul>
+<p>Ролики 60 кадров/с, цикл 4 с.</p>
+<div class="scroll"><table><tr><th></th><th>сидит</th><th>стоит</th><th>шагает</th><th>бежит</th><th>прыгает</th></tr><tr><th>Мейн-кун</th><td><video src="rev2d/out/maine_sit.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/maine_stand.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/maine_walk.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/maine_run.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/maine_jump.mp4" autoplay loop muted playsinline></video></td></tr><tr><th>Сфинкс</th><td><video src="rev2d/out/sphynx_sit.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/sphynx_stand.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/sphynx_walk.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/sphynx_run.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/sphynx_jump.mp4" autoplay loop muted playsinline></video></td></tr><tr><th>Манчкин</th><td><video src="rev2d/out/munchkin_sit.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/munchkin_stand.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/munchkin_walk.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/munchkin_run.mp4" autoplay loop muted playsinline></video></td><td><video src="rev2d/out/munchkin_jump.mp4" autoplay loop muted playsinline></video></td></tr></table></div>
 
 <h2>3. God Mode AI — нейросеть перерисовывает каждый кадр</h2>
 <p>Загрузил целого котика (вид сбоку), выбрал «Run V5» и подсказку «бежит на четырёх лапах». 1 кредит, около минуты. Получилась рысь на четырёх лапах с живой шерстью и хвостом, это не скелет. Фон серый, его надо вырезать. Spine-авториг у них сейчас только по инвайтам.</p>
