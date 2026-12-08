@@ -6,7 +6,8 @@ const BREEDS = ['maine', 'sphynx', 'munchkin'];
 const NAMES = { maine: 'Мейн-кун', sphynx: 'Сфинкс', munchkin: 'Манчкин' };
 const ORDER = ['hf', 'ff', 'tail', 'torso', 'hn', 'fn', 'head']; // дальние лапы → хвост → туловище → ближние → голова
 const OUT = '#4a2a1c';
-const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+const cv = document.getElementById('c');
+let ctx = cv.getContext('2d');
 let W = 0, H = 0, dpr = 1;
 function resize() { dpr = devicePixelRatio || 1; W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; }
 addEventListener('resize', resize); resize();
@@ -255,4 +256,15 @@ function frame(now) {
 requestAnimationFrame(frame);
 
 // для проверки: kotikiTest.blink() — все моргнут
-window.kotikiTest = { hold(k) { forceBlink = k; }, blink() { cats.forEach(c => { c.blinkAt = 0; c.blinkT = -1; }); }, cats };
+/** Картинка котика целиком (стоит, вид сбоку) на прозрачном фоне — для внешних генераторов. */
+function still(id, size = 700) {
+  const c = cats.find(x => x.id === id); if (!c) return null;
+  const off = document.createElement('canvas'); off.width = size * 2.6; off.height = size * 1.8;
+  const keep = ctx, keepAnim = anim, keepT = T, keepAt = animAt;
+  ctx = off.getContext('2d'); anim = 'stand'; animAt = T - 10;
+  c.spring = {}; forceBlink = 0;
+  drawCat(c, off.width * 0.62, off.height * 0.92, size, 0);
+  ctx = keep; anim = keepAnim; T = keepT; animAt = keepAt; forceBlink = -1; c.spring = {};
+  return off.toDataURL('image/png');
+}
+window.kotikiTest = { still, hold(k) { forceBlink = k; }, blink() { cats.forEach(c => { c.blinkAt = 0; c.blinkT = -1; }); }, cats };

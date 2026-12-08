@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Котики — сравнение способов анимации</title>
+<style>
+body{margin:0;background:#f0e4c8;color:#4a2a1c;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1200px;margin:0 auto;padding:24px}
+h1{font-size:26px;margin:0 0 6px} h2{font-size:20px;margin:28px 0 6px}
+p{margin:4px 0 12px;max-width:820px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+figure{margin:0;background:#fff8e8;border:2px solid #4a2a1c22;border-radius:14px;padding:8px}
+video{width:100%;border-radius:10px;display:block}
+figcaption{font-size:14px;padding:6px 4px 0;opacity:.8}
+a{color:#a0522d}
+</style></head><body><main>
+<h1>Мейн-кун: три способа оживить одну картинку</h1>
+<p>Части мейн-куна одни и те же (нарисованы ChatGPT). Ниже — три способа заставить их двигаться.</p>
+
+<h2>1. Наш скелет на Canvas (живой, в браузере)</h2>
+<p>Код на JS: моргание, гибкий хвост, плавный переход между анимациями. Открыть: <a href="./">art-test/</a>.</p>
+
+<h2>2. Rev2D — та же нарезка, «настоящий» риг</h2>
+<p>Модель — один JSON, его генерирует <code>rev2d/build.py</code>. Хвост — сетка на цепочке из 5 костей, у век свои параметры, хвост раскачивает физика-маятник. Анимации — параметры с плавными кривыми, моргание лежит отдельным слоем. Модель экспортируется в Spine и Live2D.</p>
+<div class="row">
+<figure><video src="rev2d/out/sit.mp4" autoplay loop muted playsinline></video><figcaption>сидит + моргает</figcaption></figure>
+<figure><video src="rev2d/out/run.mp4" autoplay loop muted playsinline></video><figcaption>бежит</figcaption></figure>
+<figure><video src="rev2d/out/jump.mp4" autoplay loop muted playsinline></video><figcaption>прыгает</figcaption></figure>
+</div>
+
+<h2>3. God Mode AI — нейросеть перерисовывает каждый кадр</h2>
+<p>Загрузил целого котика (вид сбоку), выбрал «Run V5» и подсказку «бежит на четырёх лапах». 1 кредит, около минуты. Получилась рысь на четырёх лапах с живой шерстью и хвостом, это не скелет. Фон серый, его надо вырезать. Spine-авториг у них сейчас только по инвайтам.</p>
+<div class="row">
+<figure><video src="godmode/maine_run.mp4" autoplay loop muted playsinline></video><figcaption>God Mode, Run V5, 21 кадр</figcaption></figure>
+</div>
+</main></body></html>
